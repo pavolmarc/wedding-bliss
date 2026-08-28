@@ -15,13 +15,27 @@ function calc() {
   };
 }
 
+function hasPhotoAlbumAccess() {
+  if (typeof window === "undefined") {
+    return false;
+  }
+
+  const searchParams = new URLSearchParams(window.location.search);
+  if (searchParams.get("photos") === "1") {
+    return true;
+  }
+
+  const hashQuery = window.location.hash.split("?")[1];
+  return hashQuery ? new URLSearchParams(hashQuery).get("photos") === "1" : false;
+}
+
 export function Countdown() {
   const [t, setT] = useState(calc);
-  const [showPhotoAlbum, setShowPhotoAlbum] = useState(false);
+  const [showPhotoAlbum, setShowPhotoAlbum] = useState(hasPhotoAlbumAccess);
   const hasStarted = showPhotoAlbum || WEDDING_DATE <= Date.now();
 
   useEffect(() => {
-    setShowPhotoAlbum(new URLSearchParams(window.location.search).get("photos") === "1");
+    setShowPhotoAlbum(hasPhotoAlbumAccess());
     const id = window.setInterval(() => setT(calc()), 1000);
     return () => clearInterval(id);
   }, []);
