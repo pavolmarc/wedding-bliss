@@ -24,7 +24,7 @@ const drinks = [
 
 const otherDrinks = [
   { label: "Víno", value: "Biele, červené a papájové víno" },
-  { label: "Pivo", value: "Čapované" },
+  { label: "Pivo", value: "Kutnohorská Bronzová 10°" },
   {
     label: "Tvrdý alkohol",
     value: "Vodka, Pampero rum, Jameson, Gin (r/b) a Jägermeister",
