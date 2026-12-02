@@ -8,10 +8,7 @@ body {
   box-sizing: border-box;
   padding: 1.25rem;
   place-items: center;
-  background:
-    linear-gradient(to bottom, oklch(0.965 0.018 12 / 65%) 50%, oklch(0.965 0.018 12)),
-    url("./assets/wedding-hero.jpg") center / cover no-repeat,
-    oklch(0.965 0.018 12);
+  background: radial-gradient(ellipse at top, oklch(0.91 0.04 12), oklch(0.965 0.018 12) 75%);
   color: oklch(0.34 0.13 18);
   text-align: center;
 }
