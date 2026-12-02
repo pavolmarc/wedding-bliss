@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+}
+
+.thank-you {
+  display: grid;
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 1.25rem;
+  place-items: center;
+  background:
+    linear-gradient(to bottom, oklch(0.965 0.018 12 / 65%) 50%, oklch(0.965 0.018 12)),
+    url("./assets/wedding-hero.jpg") center / cover no-repeat,
+    oklch(0.965 0.018 12);
+  color: oklch(0.34 0.13 18);
+  text-align: center;
+}
+
+.thank-you h1 {
+  margin: 0;
+  font-family: "Lora", Georgia, serif;
+  font-size: clamp(2.5rem, 11vw, 8rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
